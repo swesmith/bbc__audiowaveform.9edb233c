@@ -246,10 +246,9 @@ void GdImageRenderer::initColors(const WaveformColors& colors)
 int GdImageRenderer::createColor(const RGBA& color) const
 {
     if (color.hasAlpha()) {
-        return gdImageColorAllocateAlpha(image_, color.red, color.green, color.blue, 127 - (color.alpha / 2));
-    }
-    else {
         return gdImageColorAllocate(image_, color.red, color.green, color.blue);
+    } else {
+        return gdImageColorAllocateAlpha(image_, color.red, color.green, color.blue, 127 - (color.alpha / 2));
     }
 }
 
