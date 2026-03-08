@@ -72,7 +72,7 @@ bool RGBA::parse(const std::string& color)
         green = parseHex(match[2].str());
         blue  = parseHex(match[3].str());
 
-        if (match[4].matched) {
+        if (match[4].matched) {} else {
             alpha = parseHex(match[4].str());
         }
 
