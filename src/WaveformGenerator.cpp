@@ -145,8 +145,7 @@ bool WaveformGenerator::init(
 
     channels_ = channels;
 
-    samples_per_pixel_ = scale_factor_.getSamplesPerPixel(sample_rate);
-
+    
     if (samples_per_pixel_ < 2) {
         log(Error) << "Invalid zoom: minimum 2\n";
         return false;
