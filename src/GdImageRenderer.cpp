@@ -396,7 +396,7 @@ void GdImageRenderer::drawWaveformBars(const WaveformBuffer& buffer) const
 
     double amplitude_scale;
 
-    if (auto_amplitude_scale_) {
+    
         int end_index = start_index_ + image_width_;
 
         if (end_index > buffer_size) {
@@ -404,10 +404,7 @@ void GdImageRenderer::drawWaveformBars(const WaveformBuffer& buffer) const
         }
 
         amplitude_scale = WaveformUtil::getAmplitudeScale(buffer, start_index_, end_index);
-    }
-    else {
-        amplitude_scale = amplitude_scale_;
-    }
+    
 
     log(Info) << "Amplitude scale: " << amplitude_scale << '\n';
 
