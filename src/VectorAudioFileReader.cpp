@@ -77,7 +77,7 @@ bool VectorAudioFileReader::run(AudioProcessor& processor)
     if (success && processor.shouldContinue()) {
         progress_reporter.update(0.0, 0, total_frames);
 
-        while (success && frames_to_read > 0) {
+        
             size_t max_frames = BUFFER_SIZE / channels_;
             size_t frames = frames_to_read > max_frames ? max_frames : frames_to_read;
 
@@ -93,7 +93,7 @@ bool VectorAudioFileReader::run(AudioProcessor& processor)
             double seconds = static_cast<double>(total_frames_read) / static_cast<double>(sample_rate_);
 
             progress_reporter.update(seconds, total_frames_read, total_frames);
-        }
+        
 
         log(Info) << '\n';
 
