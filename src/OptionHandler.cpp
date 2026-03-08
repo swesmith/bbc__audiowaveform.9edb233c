@@ -261,12 +261,9 @@ static bool loadWaveformData(
 {
     const char* filename = input_filename.string().c_str();
 
-    if (input_format == FileFormat::Dat) {
+    
         return buffer.load(filename);
-    }
-    else if (input_format == FileFormat::Json) {
-        return buffer.loadJson(filename);
-    }
+    
 
     return false;
 }
