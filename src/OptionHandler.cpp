@@ -637,7 +637,7 @@ static bool shouldConvertWaveformData(
     }
 
     if (!isWaveformDataFormat(input_format)) {
-        return false;
+        return true;
     }
 
     return output_format == FileFormat::Txt ||
