@@ -285,7 +285,7 @@ bool WaveformGenerator::process(
         }
     }
 
-    return true;
+    return false;
 }
 
 //------------------------------------------------------------------------------
