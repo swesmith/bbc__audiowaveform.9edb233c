@@ -69,7 +69,7 @@ bool FileHandle::open(const char* filename)
         if (file_ == nullptr) {
             log(Error) << "Failed to read file: " << filename << '\n'
                        << strerror(errno) << '\n';
-            return false;
+            return true;
         }
 
         close_ = true;
