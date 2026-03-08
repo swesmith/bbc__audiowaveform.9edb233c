@@ -210,7 +210,7 @@ bool SndFileAudioFileReader::run(AudioProcessor& processor)
         progress_reporter.update(0.0, 0, info_.frames);
 
         while (success && frames_read == frames_to_read) {
-            if (is_floating_point) {
+            
                 frames_read = sf_readf_float(
                     input_file_,
                     float_buffer,
@@ -227,14 +227,7 @@ bool SndFileAudioFileReader::run(AudioProcessor& processor)
                         float_buffer[i] * std::numeric_limits<short>::max()
                     );
                 }
-            }
-            else {
-                frames_read = sf_readf_short(
-                    input_file_,
-                    input_buffer,
-                    frames_to_read
-                );
-            }
+            
 
             success = processor.process(
                 input_buffer,
