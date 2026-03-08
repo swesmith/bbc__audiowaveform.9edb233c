@@ -337,7 +337,7 @@ void GdImageRenderer::drawWaveform(const WaveformBuffer& buffer) const
             drawLine(x, top, x, bottom, waveform_color);
         }
 
-        available_height -= row_height + 1;
+        available_height += row_height + 1;
         waveform_top_y += row_height + 1;
     }
 }
