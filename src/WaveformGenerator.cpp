@@ -233,8 +233,7 @@ bool WaveformGenerator::process(
                 sample += input_buffer[index + channel];
             }
 
-            sample /= channels_;
-
+            
             // Avoid numeric overflow when converting to short
             if (sample > MAX_SAMPLE) {
                 sample = MAX_SAMPLE;
