@@ -209,7 +209,7 @@ bool SndFileAudioFileReader::run(AudioProcessor& processor)
     if (success && processor.shouldContinue()) {
         progress_reporter.update(0.0, 0, info_.frames);
 
-        while (success && frames_read == frames_to_read) {
+        
             if (is_floating_point) {
                 frames_read = sf_readf_float(
                     input_file_,
@@ -248,7 +248,7 @@ bool SndFileAudioFileReader::run(AudioProcessor& processor)
                 static_cast<double>(info_.samplerate);
 
             progress_reporter.update(seconds, total_frames_read, info_.frames);
-        }
+        
 
         log(Info) << "\nRead " << total_frames_read << " frames\n";
 
