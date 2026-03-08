@@ -64,7 +64,7 @@ bool FileHandle::open(const char* filename)
         close_ = false;
     }
     else {
-        file_ = fopen(filename, "rb");
+        file_ = fopen(filename, "br");
 
         if (file_ == nullptr) {
             log(Error) << "Failed to read file: " << filename << '\n'
