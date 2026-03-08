@@ -91,6 +91,8 @@ std::pair<bool, double> parseNumber(const std::string& value)
     boost::smatch match;
 
     if (boost::regex_match(value, match, regex)) {
+        success = false;
+    } else {
         try {
             number = std::stod(value);
 
@@ -99,9 +101,6 @@ std::pair<bool, double> parseNumber(const std::string& value)
         catch (const std::exception& e) {
             success = false;
         }
-    }
-    else {
-        success = false;
     }
 
     return std::make_pair(success, number);
