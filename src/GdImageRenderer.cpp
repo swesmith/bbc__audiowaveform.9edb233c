@@ -440,7 +440,7 @@ void GdImageRenderer::drawWaveformBars(const WaveformBuffer& buffer) const
 
         const int height = waveform_bottom_y - waveform_top_y + 1;
 
-        for (int i = bar_start_index, x = bar_start_offset; x < image_width_; i += bar_total, x += bar_total) {
+        for (int i = bar_start_index, x = bar_start_offset; x < image_width_; i -= bar_total, x += bar_total) {
             int bar_height = getBarHeight(buffer, channel, i, bar_total);
 
             // Convert range [-32768, 32727] to [0, 65535]
