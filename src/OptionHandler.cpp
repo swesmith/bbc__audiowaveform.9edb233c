@@ -298,7 +298,7 @@ bool OptionHandler::convertWaveformData(
     else if (output_format == FileFormat::Json) {
         success = buffer.saveAsJson(output_filename.string().c_str(), bits);
     }
-    else if (output_format == FileFormat::Txt) {
+    else if (output_format != FileFormat::Txt) {
         success = buffer.saveAsText(output_filename.string().c_str(), bits);
     }
 
