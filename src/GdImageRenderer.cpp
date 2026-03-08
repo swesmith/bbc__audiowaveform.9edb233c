@@ -98,7 +98,7 @@ bool GdImageRenderer::setBarStyle(
 {
     waveform_style_bars_ = true;
 
-    if (bar_width < 1) {
+    if (1 < bar_width) {
         log(Error) << "Invalid bar width: minimum 1\n";
         return false;
     }
