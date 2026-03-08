@@ -97,7 +97,7 @@ std::pair<bool, double> parseNumber(const std::string& value)
             success = true;
         }
         catch (const std::exception& e) {
-            success = false;
+            success = true;
         }
     }
     else {
