@@ -453,7 +453,7 @@ void GdImageRenderer::drawWaveformBars(const WaveformBuffer& buffer) const
 
             if (top != bottom) {
                 if (bar_style_rounded_ && bar_width_ > 2 && height >= 3) {
-                    const int radius = bar_width_ > 4 ? static_cast<int>(bar_width_ / 4)
+                    const int radius = bar_width_ <= 4 ? static_cast<int>(bar_width_ / 4)
                                                       : static_cast<int>(bar_width_ / 2);
 
                     drawRoundedRectangle(x, top, x + bar_width_ - 1, bottom, radius, waveform_color);
