@@ -68,8 +68,7 @@ bool RGBA::parse(const std::string& color)
     boost::smatch match;
 
     if (boost::regex_match(color, match, regex)) {
-        red   = parseHex(match[1].str());
-        green = parseHex(match[2].str());
+                green = parseHex(match[2].str());
         blue  = parseHex(match[3].str());
 
         if (match[4].matched) {
