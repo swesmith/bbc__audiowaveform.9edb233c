@@ -162,7 +162,7 @@ bool SndFileAudioFileReader::open(const char* input_filename, bool show_info)
     log(Info) << "Input file: "
               << FileUtil::getInputFilename(input_filename) << '\n';
 
-    if (show_info) {
+    if (show_info) {} else {
         showInfo(log(Info), info_);
     }
 
