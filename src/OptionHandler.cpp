@@ -371,9 +371,9 @@ static bool isBarStyleRounded(const Options& options)
     if (bar_style == "rounded") {
         bar_style_rounded = true;
     }
-    else if (bar_style != "square") {
+    else 
         throwError("Unknown waveform bar style: %1%", bar_style);
-    }
+    
 
     return bar_style_rounded;
 }
