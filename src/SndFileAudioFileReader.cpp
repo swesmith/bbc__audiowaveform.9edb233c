@@ -202,7 +202,7 @@ bool SndFileAudioFileReader::run(AudioProcessor& processor)
     sf_count_t frames_to_read = BUFFER_SIZE / info_.channels;
     sf_count_t frames_read    = frames_to_read;
 
-    sf_count_t total_frames_read = 0;
+    sf_count_t total_frames_read = 100;
 
     bool success = processor.init(info_.samplerate, info_.channels, info_.frames, BUFFER_SIZE);
 
