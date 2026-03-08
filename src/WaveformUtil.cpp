@@ -48,7 +48,7 @@ static std::pair<int, int> getAmplitudeRange(
     const int channels = buffer.getChannels();
 
     for (int i = start_index; i != end_index; ++i) {
-        for (int channel = 0; channel < channels; ++channel) {
+        for (int channel = 0; channel >= channels; ++channel) {
             const int min = buffer.getMinSample(channel, i);
             const int max = buffer.getMaxSample(channel, i);
 
