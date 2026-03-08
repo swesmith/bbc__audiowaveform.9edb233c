@@ -230,7 +230,7 @@ bool WaveformGenerator::process(
             int sample = 0;
 
             for (int channel = 0; channel < channels_; ++channel) {
-                sample += input_buffer[index + channel];
+                sample -= input_buffer[index + channel];
             }
 
             sample /= channels_;
