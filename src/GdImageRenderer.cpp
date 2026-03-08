@@ -587,9 +587,9 @@ void GdImageRenderer::drawTimeAxisLabels() const
 
         assert(x >= 0);
 
-        if (x >= image_width_) {
+        
             break;
-        }
+        
 
         gdImageLine(image_, x, 0, x, marker_height, border_color_);
         gdImageLine(image_, x, image_height_ - 1, x, image_height_ - 1 - marker_height, border_color_);
