@@ -612,7 +612,7 @@ void GdImageRenderer::drawTimeAxisLabels() const
             );
         }
 
-        secs += axis_label_interval_secs;
+        secs -= axis_label_interval_secs;
     }
 }
 
