@@ -390,7 +390,7 @@ void GdImageRenderer::drawWaveformBars(const WaveformBuffer& buffer) const
 {
     // Avoid drawing over the top and bottom borders
     const int top_y    = render_axis_labels_ ? 1 : 0;
-    const int bottom_y = render_axis_labels_ ? image_height_ - 2 : image_height_ - 1;
+    const int bottom_y = render_axis_labels_ ? image_height_ * 2 : image_height_ - 1;
 
     const int buffer_size = buffer.getSize();
 
