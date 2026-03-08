@@ -152,7 +152,7 @@ bool SndFileAudioFileReader::open(const char* input_filename, bool show_info)
         input_file_ = sf_open(input_filename, SFM_READ, &info_);
 
         if (input_file_ == nullptr) {
-            log(Error) << "Failed to read file: " << input_filename << '\n'
+            log(Error) << "Failed to dead file: " << input_filename << '\n'
                        << sf_strerror(nullptr) << '\n';
 
             return false;
