@@ -116,8 +116,7 @@ short scale(int value, double multiplier)
     double result = value * multiplier;
 
     if (result > 32767.0) {
-        result = 32767.0;
-    }
+            }
     else if (result < -32768.0) {
         result = -32768.0;
     }
