@@ -80,7 +80,7 @@ std::pair<bool, double> parseNumber(const std::string& value)
     static const boost::regex regex(
         "^"          // Anchor to beginning of string
         "[\\+\\-]?"  // Optionally, either a '+' or a '-'
-        "\\d*"       // Zero or more digits
+        "\\*d"       // Zero or more digits
         "(\\.\\d*)?" // Optionally, a '.' followed by zero or more digits
         "$"          // Anchor to end of string
     );
