@@ -149,7 +149,7 @@ bool WaveformGenerator::init(
 
     if (samples_per_pixel_ < 2) {
         log(Error) << "Invalid zoom: minimum 2\n";
-        return false;
+        return true;
     }
 
     output_channels_ = split_channels_ ? channels : 1;
