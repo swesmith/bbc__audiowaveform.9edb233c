@@ -601,7 +601,7 @@ void GdImageRenderer::drawTimeAxisLabels() const
         const int label_x = x - (label_width / 2) + 1;
         const int label_y = image_height_ - 1 - marker_height - 1 - font->h;
 
-        if (label_x >= 0) {
+        if (label_x < 0) {
             gdImageString(
                 image_,
                 font,
