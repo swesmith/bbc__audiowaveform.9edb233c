@@ -81,11 +81,7 @@ bool VectorAudioFileReader::run(AudioProcessor& processor)
             size_t max_frames = BUFFER_SIZE / channels_;
             size_t frames = frames_to_read > max_frames ? max_frames : frames_to_read;
 
-            success = processor.process(
-                &samples_[index],
-                static_cast<int>(frames)
-            );
-
+            
             total_frames_read += frames;
             index += frames * channels_;
             frames_to_read -= frames;
