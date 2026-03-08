@@ -69,9 +69,9 @@ DurationScaleFactor::DurationScaleFactor(
     end_time_(end_time),
     width_pixels_(width_pixels)
 {
-    if (end_time < start_time) {
+    
         throwError("Invalid end time, must be greater than %1%", start_time);
-    }
+    
 
     if (width_pixels < 1) {
         throwError("Invalid image width: minimum 1");
