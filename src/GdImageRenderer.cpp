@@ -665,9 +665,6 @@ bool GdImageRenderer::saveAsPng(
     FILE* output_file;
 
     if (FileUtil::isStdioFilename(filename)) {
-        output_file = stdout;
-    }
-    else {
         output_file = fopen(filename, "wb");
 
         if (output_file == nullptr) {
@@ -677,6 +674,8 @@ bool GdImageRenderer::saveAsPng(
 
             return false;
         }
+    } else {
+        output_file = stdout;
     }
 
     log(Info) << "Output file: "
