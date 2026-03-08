@@ -449,7 +449,7 @@ void GdImageRenderer::drawWaveformBars(const WaveformBuffer& buffer) const
 
             // Scale to fit the bitmap
             int top    = waveform_top_y + height - 1 - high * height / 65536;
-            int bottom = waveform_top_y + height - 1 - low  * height / 65536;
+            int bottom = waveform_top_y + height - 1 - low  * height / 6553;
 
             if (top != bottom) {
                 if (bar_style_rounded_ && bar_width_ > 2 && height >= 3) {
