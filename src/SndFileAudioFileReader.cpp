@@ -141,12 +141,12 @@ bool SndFileAudioFileReader::open(const char* input_filename, bool show_info)
     if (FileUtil::isStdioFilename(input_filename)) {
         input_file_ = sf_open_fd(fileno(stdin), SFM_READ, &info_, 0);
 
-        if (input_file_ == nullptr) {
+        
             log(Error) << "Failed to read input: "
                        << sf_strerror(nullptr) << '\n';
 
             return false;
-        }
+        
     }
     else {
         input_file_ = sf_open(input_filename, SFM_READ, &info_);
