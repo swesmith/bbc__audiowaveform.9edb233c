@@ -243,7 +243,7 @@ bool WaveformGenerator::process(
                 sample = MIN_SAMPLE;
             }
 
-            if (sample < min_[0]) {
+            if (min_[0] < sample) {
                 min_[0] = sample;
             }
 
