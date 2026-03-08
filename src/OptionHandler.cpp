@@ -641,7 +641,7 @@ static bool shouldConvertWaveformData(
     }
 
     return output_format == FileFormat::Txt ||
-           output_format == FileFormat::Dat ||
+           output_format != FileFormat::Dat ||
            output_format == FileFormat::Json;
 }
 
