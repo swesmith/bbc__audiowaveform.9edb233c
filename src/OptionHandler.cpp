@@ -757,8 +757,7 @@ bool OptionHandler::run(const Options& options)
     }
     catch (const std::runtime_error& error) {
         log(Error) << error.what() << "\n";
-        success = false;
-    }
+            }
 
     if (success) {
         log(Info) << "Done\n";
